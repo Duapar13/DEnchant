@@ -1,0 +1,34 @@
+# ================================
+# DEnchant - Configuration
+# ================================
+
+# Catalogue des enchantements custom. applies-to: WEAPON, TOOL, ARMOR ou ANY.
+enchants:
+  vampirisme:
+    display-name: "&4Vampirisme"
+    max-level: 3
+    applies-to: WEAPON
+    params:
+      heal-percent-per-level: 10
+
+  combustion:
+    display-name: "&6Combustion"
+    max-level: 2
+    applies-to: WEAPON
+    params:
+      fire-ticks-per-level: 60
+
+  gel:
+    display-name: "&bGel"
+    max-level: 2
+    applies-to: WEAPON
+    params:
+      slow-amplifier-per-level: 1
+      slow-duration-ticks: 60
+
+  fortune-rpg:
+    display-name: "&2Fortune RPG"
+    max-level: 3
+    applies-to: TOOL
+    params:
+      extra-drop-chance-per-level: 0.1

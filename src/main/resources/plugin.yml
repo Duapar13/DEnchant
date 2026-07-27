@@ -1,0 +1,20 @@
+name: DEnchant
+version: '${project.version}'
+main: com.duapar.denchant.DEnchant
+api-version: '26.1'
+author: Duapar
+description: Enchantements RPG custom appliqués via parchemins consommables (vampirisme, combustion, gel, fortune) - catalogue défini dans config.yml.
+softdepend: [DAPI]
+
+permissions:
+  denchant.use:
+    description: Autorise à appliquer un parchemin.
+    default: true
+  denchant.admin:
+    description: Autorise à donner des parchemins.
+    default: op
+
+commands:
+  enchant:
+    description: Applique un enchantement custom, ou gère les parchemins.
+    usage: /enchant apply <enchantement>|list|give <joueur> <enchantement> [niveau]
